@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img">
+<title>MVP night-defense screen mockup</title>
+<desc>Greybox mockup of the Spring Day 3 night defense view: three horizontal lanes with placed crop-defenders, approaching husks and bats, a top HUD with phase filmstrip, wave progress, farm HP and resources, and a bottom plant-selection tray with costs and cooldowns.</desc>
+<defs>
+<marker id="mvpArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#CECBF6"/></marker>
+</defs>
+
+<rect x="0" y="0" width="1200" height="64" fill="#F1EFE8"/>
+<line x1="0" y1="64" x2="1200" y2="64" stroke="#D3D1C7" stroke-width="0.5"/>
+
+<text x="20" y="20" font-size="11" fill="#5F5E5A" font-family="sans-serif">Spring · Day 3</text>
+<rect x="20" y="28" width="42" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+<text x="41" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#5F5E5A">Day</text>
+<rect x="66" y="28" width="42" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+<text x="87" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#5F5E5A">Dusk</text>
+<rect x="112" y="28" width="52" height="26" rx="4" fill="#CECBF6"/>
+<text x="138" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" font-weight="500" fill="#26215C">Night</text>
+<rect x="168" y="28" width="42" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+<text x="189" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#5F5E5A">Dawn</text>
+
+<text x="440" y="20" font-size="11" fill="#5F5E5A" font-family="sans-serif">Wave 1 of 3</text>
+<rect x="440" y="28" width="320" height="26" rx="4" fill="#EAE8E0" stroke="#D3D1C7" stroke-width="0.5"/>
+<rect x="440" y="28" width="108" height="26" rx="4" fill="#7F77DD"/>
+<text x="600" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#26215C">5 of 14 enemies</text>
+
+<text x="820" y="20" font-size="11" fill="#5F5E5A" font-family="sans-serif">Farm HP</text>
+<rect x="820" y="28" width="120" height="26" rx="4" fill="#EAE8E0" stroke="#D3D1C7" stroke-width="0.5"/>
+<rect x="820" y="28" width="102" height="26" rx="4" fill="#97C459"/>
+<text x="880" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#173404">85 / 100</text>
+
+<rect x="958" y="28" width="74" height="26" rx="13" fill="#FAC775"/>
+<text x="995" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#412402">Sun 220</text>
+<rect x="1040" y="28" width="74" height="26" rx="13" fill="#C0DD97"/>
+<text x="1077" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#173404">Seeds 12</text>
+<rect x="1126" y="24" width="54" height="34" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="1153" y="45" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#2C2C2A">Pause</text>
+
+<rect x="0" y="64" width="1200" height="576" fill="#2A2647"/>
+<rect x="0" y="76" width="1200" height="184" fill="#3C3485" opacity="0.22"/>
+<rect x="0" y="272" width="1200" height="184" fill="#3C3485" opacity="0.35"/>
+<rect x="0" y="468" width="1200" height="172" fill="#3C3485" opacity="0.22"/>
+
+<text x="18" y="94" font-size="11" fill="#CECBF6" font-family="sans-serif">Sky lane · airborne only</text>
+<text x="18" y="290" font-size="11" fill="#CECBF6" font-family="sans-serif">Mid lane · ground</text>
+<text x="18" y="486" font-size="11" fill="#CECBF6" font-family="sans-serif">Low lane · crawlers</text>
+
+<rect x="40" y="88" width="120" height="540" fill="#1F1B4A" rx="6"/>
+<text x="100" y="352" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#CECBF6">Spawn</text>
+<line x1="100" y1="362" x2="100" y2="392" stroke="#CECBF6" stroke-width="1" marker-end="url(#mvpArrow)"/>
+
+<rect x="1040" y="88" width="140" height="540" rx="10" fill="#FAC775"/>
+<rect x="1074" y="380" width="72" height="96" rx="4" fill="#BA7517"/>
+<path d="M1068,380 L1110,340 L1152,380 Z" fill="#854F0B"/>
+<rect x="1098" y="420" width="24" height="56" fill="#412402"/>
+<text x="1110" y="510" font-size="13" text-anchor="middle" font-family="sans-serif" font-weight="500" fill="#412402">Farmhouse</text>
+<text x="1110" y="526" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#633806">defend this</text>
+
+<g transform="translate(400,140)">
+<rect x="-26" y="0" width="52" height="52" rx="6" fill="#C0DD97" stroke="#27500A" stroke-width="0.5"/>
+<circle cx="0" cy="-2" r="10" fill="#97C459" stroke="#27500A" stroke-width="0.5"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Peashoot</text>
+</g>
+<g transform="translate(720,140)">
+<rect x="-26" y="0" width="52" height="52" rx="6" fill="#C0DD97" stroke="#27500A" stroke-width="0.5"/>
+<circle cx="0" cy="-2" r="10" fill="#97C459" stroke="#27500A" stroke-width="0.5"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Peashoot</text>
+</g>
+<g transform="translate(360,332)">
+<rect x="-34" y="-6" width="68" height="58" rx="4" fill="#FAC775" stroke="#633806" stroke-width="0.5"/>
+<rect x="-34" y="8" width="68" height="4" fill="#BA7517"/>
+<rect x="-34" y="28" width="68" height="4" fill="#BA7517"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Turnip Wall</text>
+</g>
+<g transform="translate(560,332)">
+<rect x="-26" y="0" width="52" height="52" rx="6" fill="#C0DD97" stroke="#27500A" stroke-width="0.5"/>
+<circle cx="0" cy="-2" r="10" fill="#97C459" stroke="#27500A" stroke-width="0.5"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Peashoot</text>
+</g>
+<g transform="translate(780,332)">
+<circle cx="0" cy="26" r="28" fill="#FAC775" stroke="#633806" stroke-width="0.5"/>
+<circle cx="0" cy="26" r="12" fill="#854F0B"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Sunflower</text>
+</g>
+<g transform="translate(500,528)">
+<rect x="-26" y="0" width="52" height="52" rx="6" fill="#C0DD97" stroke="#27500A" stroke-width="0.5"/>
+<circle cx="0" cy="-2" r="10" fill="#97C459" stroke="#27500A" stroke-width="0.5"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Peashoot</text>
+</g>
+<g transform="translate(750,528)">
+<rect x="-34" y="-6" width="68" height="58" rx="4" fill="#FAC775" stroke="#633806" stroke-width="0.5"/>
+<rect x="-34" y="8" width="68" height="4" fill="#BA7517"/>
+<rect x="-34" y="28" width="68" height="4" fill="#BA7517"/>
+<text x="0" y="68" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#EAF3DE">Turnip Wall</text>
+</g>
+
+<g transform="translate(280,140)">
+<path d="M-22,18 L-2,4 L-2,28 Z" fill="#D85A30"/>
+<path d="M22,18 L2,4 L2,28 Z" fill="#D85A30"/>
+<ellipse cx="0" cy="22" rx="10" ry="8" fill="#A32D2D"/>
+<text x="0" y="56" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#F0997B">Bat Sprite</text>
+</g>
+<g transform="translate(220,332)">
+<rect x="-18" y="0" width="36" height="60" rx="4" fill="#D85A30" stroke="#4A1B0C" stroke-width="0.5"/>
+<rect x="-24" y="14" width="48" height="6" fill="#993C1D"/>
+<circle cx="0" cy="-6" r="8" fill="#F5C4B3"/>
+<text x="0" y="76" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#F0997B">Husk</text>
+</g>
+<g transform="translate(320,332)">
+<rect x="-18" y="0" width="36" height="60" rx="4" fill="#D85A30" stroke="#4A1B0C" stroke-width="0.5"/>
+<rect x="-24" y="14" width="48" height="6" fill="#993C1D"/>
+<circle cx="0" cy="-6" r="8" fill="#F5C4B3"/>
+<text x="0" y="76" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#F0997B">Husk</text>
+</g>
+<g transform="translate(260,528)">
+<rect x="-18" y="0" width="36" height="60" rx="4" fill="#D85A30" stroke="#4A1B0C" stroke-width="0.5"/>
+<rect x="-24" y="14" width="48" height="6" fill="#993C1D"/>
+<circle cx="0" cy="-6" r="8" fill="#F5C4B3"/>
+<text x="0" y="76" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#F0997B">Husk</text>
+</g>
+
+<circle cx="510" cy="358" r="4" fill="#97C459"/>
+<circle cx="470" cy="358" r="4" fill="#97C459"/>
+<circle cx="430" cy="358" r="4" fill="#97C459" opacity="0.7"/>
+<circle cx="460" cy="554" r="4" fill="#97C459"/>
+<circle cx="420" cy="554" r="4" fill="#97C459" opacity="0.7"/>
+
+<rect x="0" y="640" width="1200" height="160" fill="#F1EFE8"/>
+<line x1="0" y1="640" x2="1200" y2="640" stroke="#D3D1C7" stroke-width="0.5"/>
+<text x="20" y="662" font-size="11" fill="#5F5E5A" font-family="sans-serif">Seed tray · press 1–5 or click to place</text>
+
+<g transform="translate(20,672)">
+<rect x="0" y="0" width="200" height="110" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<rect x="12" y="12" width="40" height="40" rx="4" fill="#C0DD97"/>
+<circle cx="32" cy="12" r="8" fill="#97C459"/>
+<text x="62" y="28" font-size="13" font-weight="500" font-family="sans-serif" fill="#2C2C2A">Peashoot Pea</text>
+<text x="62" y="46" font-size="11" font-family="sans-serif" fill="#5F5E5A">Ranged · Sun 100</text>
+<rect x="12" y="72" width="176" height="6" rx="3" fill="#EAE8E0"/>
+<rect x="12" y="72" width="176" height="6" rx="3" fill="#97C459"/>
+<text x="12" y="96" font-size="11" font-family="sans-serif" fill="#3B6D11">Ready · hotkey 1</text>
+</g>
+<g transform="translate(240,672)">
+<rect x="0" y="0" width="200" height="110" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<rect x="6" y="14" width="52" height="38" rx="4" fill="#FAC775"/>
+<rect x="6" y="24" width="52" height="4" fill="#BA7517"/>
+<rect x="6" y="40" width="52" height="4" fill="#BA7517"/>
+<text x="68" y="28" font-size="13" font-weight="500" font-family="sans-serif" fill="#2C2C2A">Turnip Wall</text>
+<text x="68" y="46" font-size="11" font-family="sans-serif" fill="#5F5E5A">Tanky · Sun 50</text>
+<rect x="12" y="72" width="176" height="6" rx="3" fill="#EAE8E0"/>
+<rect x="12" y="72" width="176" height="6" rx="3" fill="#97C459"/>
+<text x="12" y="96" font-size="11" font-family="sans-serif" fill="#3B6D11">Ready · hotkey 2</text>
+</g>
+<g transform="translate(460,672)">
+<rect x="0" y="0" width="200" height="110" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<circle cx="32" cy="32" r="22" fill="#FAC775"/>
+<circle cx="32" cy="32" r="9" fill="#854F0B"/>
+<text x="68" y="28" font-size="13" font-weight="500" font-family="sans-serif" fill="#2C2C2A">Sunflower</text>
+<text x="68" y="46" font-size="11" font-family="sans-serif" fill="#5F5E5A">Generates Sun · Sun 50</text>
+<rect x="12" y="72" width="176" height="6" rx="3" fill="#EAE8E0"/>
+<rect x="12" y="72" width="110" height="6" rx="3" fill="#EF9F27"/>
+<text x="12" y="96" font-size="11" font-family="sans-serif" fill="#854F0B">Cooling down · 4.2s</text>
+</g>
+<g transform="translate(680,672)">
+<rect x="0" y="0" width="200" height="110" rx="8" fill="#EAE8E0" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="3 3"/>
+<rect x="12" y="14" width="44" height="44" rx="4" fill="#F1EFE8"/>
+<text x="68" y="28" font-size="13" font-weight="500" font-family="sans-serif" fill="#5F5E5A">Pepper Pop</text>
+<text x="68" y="46" font-size="11" font-family="sans-serif" fill="#888780">Unlocks Day 5</text>
+<text x="12" y="96" font-size="11" font-family="sans-serif" fill="#888780">Locked · post-MVP</text>
+</g>
+<g transform="translate(900,672)">
+<rect x="0" y="0" width="200" height="110" rx="8" fill="#EAE8E0" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="3 3"/>
+<rect x="12" y="14" width="44" height="44" rx="4" fill="#F1EFE8"/>
+<text x="68" y="28" font-size="13" font-weight="500" font-family="sans-serif" fill="#5F5E5A">Scare-Owl</text>
+<text x="68" y="46" font-size="11" font-family="sans-serif" fill="#888780">Sky-lane tower</text>
+<text x="12" y="96" font-size="11" font-family="sans-serif" fill="#888780">Locked · post-MVP</text>
+</g>
+
+<text x="1180" y="740" font-size="11" text-anchor="end" font-family="sans-serif" fill="#888780">Greybox · MVP target · art not final</text>
+</svg>
