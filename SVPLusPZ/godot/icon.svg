@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+  <rect width="128" height="128" fill="#2A2647"/>
+  <rect x="20" y="60" width="88" height="50" fill="#4A7C3F"/>
+  <rect x="44" y="30" width="40" height="40" fill="#C0DD97"/>
+  <circle cx="64" cy="20" r="15" fill="#FAC775"/>
+  <text x="64" y="110" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">SVPlusPZ</text>
+</svg>

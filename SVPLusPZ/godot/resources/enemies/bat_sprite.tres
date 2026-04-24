@@ -1,0 +1,17 @@
+[gd_resource type="EnemyData" load_steps=2 format=3 uid="uid://svpz_enemy_bat"]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bat_sprite"
+display_name = "Bat Sprite"
+hp = 60
+damage = 10
+move_speed = 90.0
+armor = 0
+special_ability_id = ""
+reward_gold = 8
+reward_xp = 15
+lane_mask = 4
+prototype_color = Color(0.40, 0.20, 0.55)

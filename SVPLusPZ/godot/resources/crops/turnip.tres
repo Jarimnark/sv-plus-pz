@@ -1,0 +1,19 @@
+[gd_resource type="CropData" load_steps=2 format=3 uid="uid://svpz_crop_turnip"]
+
+[ext_resource type="Script" path="res://scripts/data/crop_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "turnip"
+display_name = "Turnip"
+stack_size = 99
+rarity = 0
+description = "A sturdy root vegetable. Grows quickly and sells well."
+seed_price = 5
+harvest_price = 15
+stage_duration_minutes = [3, 3, 4]
+season_flags = 15
+water_required = false
+yield_min = 1
+yield_max = 3
+defensive_property_id = ""

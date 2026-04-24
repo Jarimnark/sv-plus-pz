@@ -1,0 +1,22 @@
+[gd_resource type="PlantDefenderData" load_steps=2 format=3 uid="uid://svpz_def_wall"]
+
+[ext_resource type="Script" path="res://scripts/data/plant_defender_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "turnip_wall"
+display_name = "Turnip Wall"
+stack_size = 1
+rarity = 0
+description = "A tough turnip that blocks enemies. No attack. Ground or sky lanes."
+cost_to_place = 50
+cooldown_after_place_s = 5.0
+hp = 300
+damage = 0
+fire_rate_s = 0.0
+range_tiles = 0
+role = "wall"
+placement_mask = 5
+sun_production = 0
+sun_production_rate_s = 0.0
+prototype_color = Color(0.60, 0.50, 0.20)

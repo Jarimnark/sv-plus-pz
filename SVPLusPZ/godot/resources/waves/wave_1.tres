@@ -1,0 +1,39 @@
+[gd_resource type="WaveData" load_steps=7 format=3 uid="uid://svpz_wave1"]
+
+[ext_resource type="Script" path="res://scripts/data/wave_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/data/wave_spawn_entry.gd" id="2"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("2")
+enemy_id = "husk_scarecrow"
+at_second = 0.0
+lane = 1
+count = 1
+
+[sub_resource type="Resource" id="s2"]
+script = ExtResource("2")
+enemy_id = "husk_scarecrow"
+at_second = 8.0
+lane = 2
+count = 1
+
+[sub_resource type="Resource" id="s3"]
+script = ExtResource("2")
+enemy_id = "husk_scarecrow"
+at_second = 16.0
+lane = 1
+count = 1
+
+[sub_resource type="Resource" id="s4"]
+script = ExtResource("2")
+enemy_id = "bat_sprite"
+at_second = 20.0
+lane = 0
+count = 1
+
+[resource]
+script = ExtResource("1")
+id = "wave_1"
+night_index = 1
+spawns = [SubResource("s1"), SubResource("s2"), SubResource("s3"), SubResource("s4")]
+duration_s = 60.0
